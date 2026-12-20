@@ -1,8 +1,42 @@
-node_modules/
-build/
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
 dist/
-coverage/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Local raw datasets & motor recordings
+data/
+datasets/
+*.mat
+*.tdms
+*.tdms_index
+*.h5
+*.npz
+
+# Model caches & checkpoints
+.cache/
+huggingface_cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# OS & editor clutter
 .DS_Store
-*.log
-.env*
-!.env.example
+Thumbs.db
+*.swp
+.vscode/
+.idea/

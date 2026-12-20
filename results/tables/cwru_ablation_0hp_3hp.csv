@@ -1,0 +1,6 @@
+variant,task,mean,std,delta_vs_time_only
+Time Only,0HP->3HP,80.67,3.55,0.00
+FFT Only,0HP->3HP,83.95,0.47,3.28
+Time + FFT (No CORAL),0HP->3HP,83.95,1.82,3.28
+Time + CORAL,0HP->3HP,88.53,0.88,7.86
+Time + FFT + CORAL (Full),0HP->3HP,94.35,0.66,13.68

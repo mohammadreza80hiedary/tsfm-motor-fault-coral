@@ -1,0 +1,56 @@
+# CWRU Bearing Vibration Cross-Load Transfer Configuration
+dataset:
+  name: "12DriveEndFault"
+  window_length: 512
+  train_split: 0.8
+  split_seed: 42
+  normal_condition: true
+  num_classes: 14
+  loads:
+    0HP: "1797"
+    1HP: "1772"
+    2HP: "1750"
+    3HP: "1730"
+
+backbones:
+  mantisv2:
+    hf_id: "paris-noah/MantisV2"
+    return_transf_layer: 2
+    output_token: "combined"
+  moment:
+    hf_id: "AutonLab/MOMENT-1-small"
+    task_name: "embedding"
+    batch_size: 128
+
+features:
+  use_time: true
+  use_fft: true
+  fft_target_length: 512
+  per_domain_standard_scaler: true
+
+alignment:
+  method: "coral"
+  reg: 1.0
+  min_eigval: 1.0e-6
+
+classifier:
+  model: "logistic_regression"
+  max_iter: 1000
+  class_weight: null
+
+cnn_baseline:
+  epochs: 40
+  batch_size: 64
+  lr: 1.0e-3
+
+evaluation:
+  label_fraction: 0.05
+  seeds: [42, 0, 1]
+  tasks:
+    - ["0HP", "1HP"]
+    - ["0HP", "2HP"]
+    - ["0HP", "3HP"]
+    - ["3HP", "0HP"]
+    - ["3HP", "1HP"]
+    - ["3HP", "2HP"]
+  ablation_task: ["0HP", "3HP"]

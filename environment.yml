@@ -1,0 +1,25 @@
+name: motor-fd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip>=23.0
+  - numpy>=1.24,<2.3
+  - scipy>=1.11,<1.16
+  - scikit-learn>=1.3,<1.7
+  - matplotlib>=3.8,<3.11
+  - pyyaml>=6.0
+  - git
+  - pip:
+      - torch>=2.1.0,<2.7.0
+      - huggingface-hub>=0.23.0,<1.0.0
+      - einops>=0.7.0,<1.0.0
+      - git+https://github.com/vfeofanov/mantis.git
+      - momentfm>=0.1.3
+      - multivariate-cwru
+      - nptdms>=1.9.0
+      - jupyterlab>=4.0.0
+      - ipykernel>=6.25.0

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, scripts, or methodology in your research, please cite the paper below."
+title: "Data-Efficient and Load-Invariant Motor Fault Diagnosis via Frozen Time-Series Foundation Models, Time-Frequency Fusion, and CORAL Alignment"
+version: 1.0.0
+date-released: "2026-01-01"
+license: MIT
+doi: 10.5281/zenodo.25446203
+authors:
+  - family-names: Hiedary
+    given-names: Mohammadreza
+    affiliation: "Shahid Chamran University of Ahvaz"
+  - family-names: Harizavian
+    given-names: Hossein
+    affiliation: "Alumni, Shahid Chamran University of Ahvaz, Iran"
+keywords:
+  - motor fault diagnosis
+  - bearing fault detection
+  - time-series foundation models
+  - MantisV2
+  - MOMENT-1-small
+  - time-frequency fusion
+  - CORAL domain adaptation
+  - CWRU dataset
+  - PMSM stator current

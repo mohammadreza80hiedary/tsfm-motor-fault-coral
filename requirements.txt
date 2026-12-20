@@ -1,0 +1,21 @@
+# Core scientific stack (tested on Python 3.10+, NVIDIA T4 GPU)
+torch>=2.1.0,<2.7.0
+numpy>=1.24.0,<2.3.0
+scipy>=1.11.0,<1.16.0
+scikit-learn>=1.3.0,<1.7.0
+matplotlib>=3.8.0,<3.11.0
+PyYAML>=6.0,<7.0
+
+# Pretrained foundation models & Hugging Face Hub
+huggingface-hub>=0.23.0,<1.0.0
+einops>=0.7.0,<1.0.0
+mantis-tsfm @ git+https://github.com/vfeofanov/mantis.git
+momentfm>=0.1.3
+
+# Motor fault benchmark datasets
+multivariate-cwru
+nptdms>=1.9.0
+
+# Notebooks
+jupyterlab>=4.0.0
+ipykernel>=6.25.0
