@@ -1,0 +1,6 @@
+{
+  "name": "MotorFault-TSFM Repo Studio",
+  "description": "Reference GitHub repository kit and empirical benchmark explorer for Data-Efficient Motor Fault Detection using Frozen Time-Series Foundation Models (MantisV2 / MOMENT), Dual-Domain Time+FFT representations, and Unsupervised CORAL alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
